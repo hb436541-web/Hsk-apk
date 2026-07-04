@@ -1,0 +1,122 @@
+[
+  {
+    "character":"爸爸",
+    "pinyin":"bàba",
+    "banglaMeaning":"বাবা",
+    "englishMeaning":"Father",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n爸 (bà) - Father\n• Top: 父 (fù) - father radical, depicting an axe (ancient symbol of paternal authority)\n• Bottom: 巴 (bā) - phonetic component, also meaning 'to hope/expect'\n• The combination suggests a father who is expected/hoped for as the family authority\n• 爸 is a colloquial term for father, more intimate than formal 父亲 (fùqīn)",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nImagine a FATHER (爸爸) who holds an AXE (父) and HOPES (巴) to build a house for his family. He stands tall as the family authority, and everyone calls him bàba with love. The axe represents his strength, and his hope represents his care."
+  },
+  {
+    "character":"妈妈",
+    "pinyin":"māma",
+    "banglaMeaning":"মা",
+    "englishMeaning":"Mother",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n妈 (mā) - Mother\n• Left: 女 (nǚ) - woman radical\n• Right: 马 (mǎ) - horse, phonetic component\n• Originally represented a woman working as hard as a horse\n• 妈 is the affectionate term for mother",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nPicture a MOTHER (妈妈) who is a WOMAN (女) working as hard as a HORSE (马) for her family. She runs around all day like a galloping horse, but always with a warm smile. That's why we call her māma!"
+  },
+  {
+    "character":"哥哥",
+    "pinyin":"gēge",
+    "banglaMeaning":"বড় ভাই",
+    "englishMeaning":"Older Brother",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n哥 (gē) - Older Brother\n• Composed of two 可 (kě) stacked vertically\n• 可 means 'can/approve' - an approved/qualified person\n• Doubling suggests someone who is doubly capable\n• Used for older male siblings",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nYour OLDER BROTHER (哥哥) is twice as CAPABLE (可+可) as you! He can do everything you can do, and then some more. That's why he's the big brother - he got double the skills!"
+  },
+  {
+    "character":"姐姐",
+    "pinyin":"jiějie",
+    "banglaMeaning":"বড় বোন",
+    "englishMeaning":"Older Sister",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n姐 (jiě) - Older Sister\n• Left: 女 (nǚ) - woman radical\n• Right: 且 (qiě) - moreover/also, phonetic component\n• A woman who is moreover/superior in age",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nYour OLDER SISTER (姐姐) is a WOMAN (女) who is MOREOVER (且) older than you. She's the one who is always saying 'I'm the older one!' with pride."
+  },
+  {
+    "character":"弟弟",
+    "pinyin":"dìdi",
+    "banglaMeaning":"ছোট ভাই",
+    "englishMeaning":"Younger Brother",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n弟 (dì) - Younger Brother\n• Top: 丷 (bā) - divide/separate\n• Middle: 弓 (gōng) - bow\n• Represents a younger person bowing to show respect",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nYour YOUNGER BROTHER (弟弟) BOWS (弓) to you because you're older. He's the little one who looks up to you and sometimes bows his head when he wants a favor!"
+  },
+  {
+    "character":"妹妹",
+    "pinyin":"mèimei",
+    "banglaMeaning":"ছোট বোন",
+    "englishMeaning":"Younger Sister",
+    "category":"PEOPLE & FAMILY",
+    "subtopic":"1.1 Family Members",
+    "etymology":"🔬 Character Etymology & Analysis\n\n妹 (mèi) - Younger Sister\n• Left: 女 (nǚ) - woman radical\n• Right: 未 (wèi) - not yet, future\n• A woman who is not yet grown",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nYour YOUNGER SISTER (妹妹) is a WOMAN (女) who is NOT YET (未) as old as you. She's still growing up, and you're the big one who watches over her."
+  },
+  {
+    "character":"苹果",
+    "pinyin":"píngguǒ",
+    "banglaMeaning":"আপেল",
+    "englishMeaning":"Apple",
+    "category":"FOOD",
+    "subtopic":"2.1 Fruits",
+    "etymology":"🔬 Character Etymology & Analysis\n\n苹果 (píngguǒ) - Apple\n• 苹 (píng): Top 艹 (grass/plant radical) + 平 (flat/level)\n• 果 (guǒ): Fruit, depicts a tree with fruit on top\n• A flat/level plant with fruit = apple",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nImagine a FLAT (平) GRASS (艹) field with FRUIT (果) trees. The most LEVEL and perfect fruit you pick is an APPLE (苹果). The fruit sits perfectly flat on the grass!"
+  },
+  {
+    "character":"香蕉",
+    "pinyin":"xiāngjiāo",
+    "banglaMeaning":"কলা",
+    "englishMeaning":"Banana",
+    "category":"FOOD",
+    "subtopic":"2.1 Fruits",
+    "etymology":"🔬 Character Etymology & Analysis\n\n香蕉 (xiāngjiāo) - Banana\n• 香 (xiāng): Fragrant (禾 grain + 曰 sun/say) = fragrant grain\n• 蕉 (jiāo): Plant with 焦 (burnt) - banana plant\n• Named for its fragrant quality",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nA BANANA (香蕉) smells so FRAGRANT (香) that even the PLANT (艹) seems BURNT (焦) with excitement! The sweet fragrance fills the whole room!"
+  },
+  {
+    "character":"学校",
+    "pinyin":"xuéxiào",
+    "banglaMeaning":"স্কুল",
+    "englishMeaning":"School",
+    "category":"SCHOOL",
+    "subtopic":"3.1 Education",
+    "etymology":"🔬 Character Etymology & Analysis\n\n学校 (xuéxiào) - School\n• 学 (xué): Learn/study - depicts hands building knowledge\n• 校 (xiào): Left 木 (tree/wood) + 交 (exchange) = wooden place of exchange\n• A place where knowledge is exchanged under a wooden roof",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nAt SCHOOL (学校), you LEARN (学) by EXCHANGING (交) ideas under a WOODEN (木) roof. Students and teachers exchange knowledge in the school building!"
+  },
+  {
+    "character":"老师",
+    "pinyin":"lǎoshī",
+    "banglaMeaning":"শিক্ষক",
+    "englishMeaning":"Teacher",
+    "category":"SCHOOL",
+    "subtopic":"3.1 Education",
+    "etymology":"🔬 Character Etymology & Analysis\n\n老师 (lǎoshī) - Teacher\n• 老 (lǎo): Old/experienced - depicts an old person with a walking stick\n• 师 (shī): Master/teacher - depicts a military commander\n• An experienced master who teaches",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nA TEACHER (老师) is an OLD (老) MASTER (师) who has seen everything and now shares wisdom. With their walking stick of experience and the authority of a master, they guide students!"
+  },
+  {
+    "character":"天气",
+    "pinyin":"tiānqì",
+    "banglaMeaning":"আবহাওয়া",
+    "englishMeaning":"Weather",
+    "category":"WEATHER",
+    "subtopic":"4.1 Weather Terms",
+    "etymology":"🔬 Character Etymology & Analysis\n\n天气 (tiānqì) - Weather\n• 天 (tiān): Sky/heaven - depicts a great expanse above\n• 气 (qì): Air/breath/energy - depicts clouds/steam rising\n• The sky's air/energy = weather",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nWEATHER (天气) is the SKY's (天) BREATH (气). When the sky breathes gently, it's sunny. When it breathes hard, there's wind and rain. The sky's energy creates all weather!"
+  },
+  {
+    "character":"下雨",
+    "pinyin":"xiàyǔ",
+    "banglaMeaning":"বৃষ্টি হওয়া",
+    "englishMeaning":"To Rain",
+    "category":"WEATHER",
+    "subtopic":"4.1 Weather Terms",
+    "etymology":"🔬 Character Etymology & Analysis\n\n下雨 (xiàyǔ) - To Rain\n• 下 (xià): Down/below - one stroke under a line\n• 雨 (yǔ): Rain - depicts raindrops falling from clouds\n• Rain falling down from above",
+    "mnemonic":"🎭 Advanced Mnemonic Story\n\nWhen RAIN (雨) comes DOWN (下), water drops fall from the clouds! The character 雨 even looks like raindrops falling through a window. 下雨 means the rain is coming down!"
+  }
+]
